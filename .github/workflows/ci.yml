@@ -1,0 +1,26 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Train (short CI run)
+        run: PYTHONPATH=src python -m pinn_api.train --epochs 800
+      - name: Tests
+        run: PYTHONPATH=src pytest -q
+      - name: Eval gate
+        run: |
+          PYTHONPATH=src python -m pinn_api.evaluate
+          python - <<'PY'
+          import json, sys
+          r = json.load(open("artifacts/eval_results.json"))
+          assert r["relative_l2_u"] < 0.35, r
+          assert r["latency_ms_p95"] < 2000, r
+          print("eval gate passed", r)
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: eval-results, path: artifacts/eval_results.json }

@@ -1,0 +1,37 @@
+{
+  "purpose": "Phase 2 MF held-out CFD (unseen stenosis)",
+  "params": {
+    "Re": 200,
+    "alpha_phase": 4.0,
+    "grid": "200x100",
+    "dt": 0.001,
+    "cycles": 3,
+    "snapshots": 20
+  },
+  "cases": {
+    "0.375": {
+      "peak_centreline_throat": 1.8495445724680695,
+      "peak_wss_rate_throat": 47.765162421270624,
+      "mass_imbalance_throat_pct_max": 4.6812543897514524e-14,
+      "divergence_rms": 1.3519216607650558e-06,
+      "analytic_vs_cfd_rel_l2_mean_over_snapshots": {
+        "u": 0.25324186139664717,
+        "v": 1.0249607663161246,
+        "p": 1.152406864507602
+      },
+      "seconds": 3.8
+    },
+    "0.625": {
+      "peak_centreline_throat": 2.9036871302447627,
+      "peak_wss_rate_throat": 106.90417340347791,
+      "mass_imbalance_throat_pct_max": 5.1090024626950886e-14,
+      "divergence_rms": 1.3753137635155824e-06,
+      "analytic_vs_cfd_rel_l2_mean_over_snapshots": {
+        "u": 0.5057184902672709,
+        "v": 1.0201280736600937,
+        "p": 1.041768070015425
+      },
+      "seconds": 4.1
+    }
+  }
+}

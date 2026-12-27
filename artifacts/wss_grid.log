@@ -1,0 +1,11 @@
+/home/hatch/workspace/90-day-plan/pinn-inference-api/experiments/wss_grid_convergence.py:94: RuntimeWarning: All-NaN axis encountered
+  "estimators_peak": {k: float(np.nanmax(throat[k]))
+/home/hatch/workspace/90-day-plan/pinn-inference-api/experiments/wss_grid_convergence.py:96: RuntimeWarning: Mean of empty slice
+  "estimators_mean": {k: float(np.nanmean(throat[k]))
+0.375 100 50 peakWSS 194.31 intMean 34.62 estPeak {'quad08': 194.3, 'quad04': nan, 'cubic08': nan, 'cubic12': 203.8, 'fd_nearest': 176.0} 1.4 s
+0.375 200 100 peakWSS 47.77 intMean 18.48 estPeak {'quad08': 47.8, 'quad04': 59.9, 'cubic08': 59.9, 'cubic12': 53.8, 'fd_nearest': 49.0} 8.4 s
+0.375 320 160 peakWSS 50.38 intMean 18.04 estPeak {'quad08': 50.4, 'quad04': 67.5, 'cubic08': 65.3, 'cubic12': 54.5, 'fd_nearest': 74.8} 28.0 s
+0.625 100 50 peakWSS 74.4 intMean 27.13 estPeak {'quad08': 74.4, 'quad04': nan, 'cubic08': nan, 'cubic12': 81.3, 'fd_nearest': 57.4} 1.5 s
+0.625 200 100 peakWSS 106.9 intMean 23.06 estPeak {'quad08': 106.9, 'quad04': 262.9, 'cubic08': 172.3, 'cubic12': 122.5, 'fd_nearest': 226.6} 6.3 s
+0.625 320 160 peakWSS 102.19 intMean 22.35 estPeak {'quad08': 102.2, 'quad04': 136.0, 'cubic08': 132.9, 'cubic12': 111.1, 'fd_nearest': 148.2} 29.7 s
+saved artifacts/wss_grid_convergence.json

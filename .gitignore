@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+mlruns/
+*.pyc
+
+mlflow.db
+.cache/

@@ -1,0 +1,11 @@
+{
+  "trained_model": true,
+  "held_out_points": 2000,
+  "seed": 123,
+  "relative_l2_u": 0.318956324256384,
+  "relative_l2_v": 7.642495303910456,
+  "relative_l2_p": 0.17024775686189825,
+  "physics_residual_mse": 0.04448752477765083,
+  "latency_ms_p50": 92.2722104999707,
+  "latency_ms_p95": 98.97646665003776
+}

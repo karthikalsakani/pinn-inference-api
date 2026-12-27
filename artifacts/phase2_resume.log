@@ -1,0 +1,53 @@
+b_data loaded checkpoint
+b_data {'rel_l2_u': 0.1605577915906906, 'rel_l2_v': 0.8456812500953674, 'rel_l2_p': 0.1606484055519104} wss 0.5983270450211169 resid 41.10471820831299
+c_physics loaded checkpoint
+c_physics {'rel_l2_u': 0.8641129732131958, 'rel_l2_v': 1.027785301208496, 'rel_l2_p': 1.0607621669769287} wss 0.9763805095808518 resid 0.3844684064388275
+d_mf_seed42 loaded checkpoint
+d_mf_seed42 {'rel_l2_u': 0.14891675114631653, 'rel_l2_v': 0.8305622935295105, 'rel_l2_p': 0.1275109052658081} wss 0.6678289262785191 resid 1.2331448793411255
+{'step': 0, 'loss': 1.3164597749710083, 'data': 1.094035267829895, 'data_u': 1.313101887702942, 'data_v': 0.9466174840927124, 'data_p': 1.0223863124847412, 'physics': 74.1415023803711, 'bc': 2.891140967039782e-14}
+{'step': 500, 'loss': 0.17282474040985107, 'data': 0.12971514463424683, 'data_u': 0.10953541100025177, 'data_v': 0.13522452116012573, 'data_p': 0.14438550174236298, 'physics': 14.369863510131836, 'bc': 3.0281061946108023e-13}
+{'step': 1000, 'loss': 0.0869123786687851, 'data': 0.051671724766492844, 'data_u': 0.07050374150276184, 'data_v': 0.05873701348900795, 'data_p': 0.025774411857128143, 'physics': 11.746885299682617, 'bc': 7.612116368011304e-14}
+{'step': 1500, 'loss': 0.05464134365320206, 'data': 0.03545321524143219, 'data_u': 0.0530763678252697, 'data_v': 0.038704246282577515, 'data_p': 0.014579026028513908, 'physics': 6.396042823791504, 'bc': 1.0800358545871858e-13}
+{'step': 2000, 'loss': 0.04655247926712036, 'data': 0.03355005756020546, 'data_u': 0.059299759566783905, 'data_v': 0.028037242591381073, 'data_p': 0.013313165865838528, 'physics': 4.334139823913574, 'bc': 3.789828964973624e-13}
+{'step': 2500, 'loss': 0.027000166475772858, 'data': 0.015489361248910427, 'data_u': 0.02517927624285221, 'data_v': 0.014667737297713757, 'data_p': 0.006621071137487888, 'physics': 3.836934804916382, 'bc': 2.209002159794457e-13}
+{'step': 3000, 'loss': 0.01836319826543331, 'data': 0.01171867921948433, 'data_u': 0.02369886077940464, 'data_v': 0.007618312258273363, 'data_p': 0.0038388639222830534, 'physics': 2.214839458465576, 'bc': 8.336467367114908e-13}
+{'step': 3500, 'loss': 0.018534144386649132, 'data': 0.009719611145555973, 'data_u': 0.014964205212891102, 'data_v': 0.011236936785280704, 'data_p': 0.002957690041512251, 'physics': 2.9381778240203857, 'bc': 3.7458312276625327e-13}
+{'step': 3999, 'loss': 0.019790025427937508, 'data': 0.013444940559566021, 'data_u': 0.01910773292183876, 'data_v': 0.01711929403245449, 'data_p': 0.0041077942587435246, 'physics': 2.1150283813476562, 'bc': 3.723444621205052e-13}
+mlflow run 169661c4d02b4068aaa132fee361d9d5 (phase2-d_mf_seed43)
+trained mf seed=43 in 263.8s
+d_mf_seed43 {'rel_l2_u': 0.14986810088157654, 'rel_l2_v': 0.7959397435188293, 'rel_l2_p': 0.13087353110313416} wss 0.6688651049251944 resid 1.2998601794242859
+{'step': 0, 'loss': 1.3320451974868774, 'data': 1.0694925785064697, 'data_u': 1.2828233242034912, 'data_v': 0.8933483362197876, 'data_p': 1.0323059558868408, 'physics': 87.51753234863281, 'bc': 7.90435764259391e-14}
+{'step': 500, 'loss': 0.22497239708900452, 'data': 0.1590341031551361, 'data_u': 0.15652599930763245, 'data_v': 0.21186751127243042, 'data_p': 0.10870879888534546, 'physics': 21.97943115234375, 'bc': 1.1044459211117033e-13}
+{'step': 1000, 'loss': 0.08605976402759552, 'data': 0.06153419241309166, 'data_u': 0.07883287221193314, 'data_v': 0.07086516171693802, 'data_p': 0.034904539585113525, 'physics': 8.175189971923828, 'bc': 6.091194849943207e-14}
+{'step': 1500, 'loss': 0.057492632418870926, 'data': 0.037702109664678574, 'data_u': 0.0689285472035408, 'data_v': 0.028002403676509857, 'data_p': 0.01617537997663021, 'physics': 6.596840858459473, 'bc': 1.466471936288974e-13}
+{'step': 2000, 'loss': 0.03837188333272934, 'data': 0.018110832199454308, 'data_u': 0.030012428760528564, 'data_v': 0.017317162826657295, 'data_p': 0.007002907805144787, 'physics': 6.753684043884277, 'bc': 6.85963804747218e-14}
+{'step': 2500, 'loss': 0.0402192622423172, 'data': 0.029270999133586884, 'data_u': 0.054657869040966034, 'data_v': 0.021129759028553963, 'data_p': 0.012025370262563229, 'physics': 3.649421215057373, 'bc': 3.6979948725597567e-13}
+{'step': 3000, 'loss': 0.024506954476237297, 'data': 0.010051365941762924, 'data_u': 0.01764192432165146, 'data_v': 0.008524993434548378, 'data_p': 0.003987180069088936, 'physics': 4.8185296058654785, 'bc': 2.9333268669953783e-13}
+{'step': 3500, 'loss': 0.030157282948493958, 'data': 0.013368845917284489, 'data_u': 0.02462070994079113, 'data_v': 0.011871423572301865, 'data_p': 0.003614407032728195, 'physics': 5.596145153045654, 'bc': 1.7202920674346672e-13}
+{'step': 3999, 'loss': 0.02014733850955963, 'data': 0.009514501318335533, 'data_u': 0.018618382513523102, 'data_v': 0.007027988787740469, 'data_p': 0.0028971321880817413, 'physics': 3.5442793369293213, 'bc': 1.7667860447226347e-13}
+mlflow run 3b8db6b2deb2479b99efab11b2796958 (phase2-d_mf_seed44)
+trained mf seed=44 in 260.9s
+d_mf_seed44 {'rel_l2_u': 0.15147598087787628, 'rel_l2_v': 0.8236165046691895, 'rel_l2_p': 0.12971968948841095} wss 0.6927693671022876 resid 1.2845413088798523
+Traceback (most recent call last):
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/experiments/phase2_resume.py", line 59, in <module>
+    results["variants"]["d_mf_ensemble3"] = evaluate_field(ens_mean, held, peak)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/src/pinn_api/mf.py", line 322, in evaluate_field
+    res.append(float(residual_mse(field_fn, C, 200.0,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/src/pinn_api/model.py", line 79, in residual_mse
+    c, mx, my = physics_residual(model, pts, reynolds, physical=physical)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/src/pinn_api/model.py", line 58, in physics_residual
+    gu, gv, gp = grad(u), grad(v), grad(p)
+                 ^^^^^^^
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/src/pinn_api/model.py", line 57, in grad
+    return torch.autograd.grad(f, pts, torch.ones_like(f), create_graph=True)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/.venv/lib/python3.12/site-packages/torch/autograd/__init__.py", line 645, in grad
+    result = _engine_run_backward(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/90-day-plan/pinn-inference-api/.venv/lib/python3.12/site-packages/torch/autograd/graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn

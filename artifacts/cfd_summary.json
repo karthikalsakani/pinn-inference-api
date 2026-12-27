@@ -1,0 +1,95 @@
+{
+  "solver": "MAC staggered grid + Chorin projection + Brinkman penalisation (src/pinn_api/cfd.py)",
+  "fenics_openfoam": "not installable in VM: no pip fenics-dolfinx/dolfinx distribution; apt-get update did not complete in 5 min; no conda/docker",
+  "params": {
+    "Re": 200,
+    "alpha_phase": 4.0,
+    "domain": "x[0,4] y[-1,1]",
+    "inlet": "pulsatile parabolic U(t)(1-y^2), U=1+0.6 sin(2pi t-0.6)",
+    "stenosis_definition": "radius/height reduction s in R(x)=1-s exp(-((x-2)/0.45)^2)"
+  },
+  "validation_poiseuille": {
+    "profile_rel_l2_x3_after_2000_steps": 3.489404719608607e-05,
+    "centreline": 0.9998876737989782,
+    "max_abs_v": 2.923285787573597e-05,
+    "flux": 1.3333999999999997,
+    "flux_analytic": 1.3333333333333333,
+    "divergence_rms": 6.957281640801611e-14
+  },
+  "mesh_independence_s0.5": [
+    {
+      "nx": 100,
+      "ny": 50,
+      "dt": 0.002,
+      "seconds": 0.7,
+      "peak_centreline_throat": 2.273715669257418,
+      "peak_wss_rate_throat": 41.89545747816926,
+      "mass_imbalance_outlet_pct_max": 5.1957051472936155e-14,
+      "mass_imbalance_throat_pct_max": 4.169842017123926e-14,
+      "divergence_rms": 6.700896605959073e-06
+    },
+    {
+      "nx": 200,
+      "ny": 100,
+      "dt": 0.001,
+      "seconds": 4.4,
+      "peak_centreline_throat": 2.224515664013169,
+      "peak_wss_rate_throat": 67.29847099503823,
+      "mass_imbalance_outlet_pct_max": 4.455010981406117e-14,
+      "mass_imbalance_throat_pct_max": 4.448617573485709e-14,
+      "divergence_rms": 1.3635780368707769e-06
+    },
+    {
+      "nx": 320,
+      "ny": 160,
+      "dt": 0.000625,
+      "seconds": 15.8,
+      "peak_centreline_throat": 2.2182540774022517,
+      "peak_wss_rate_throat": 67.57634735712865,
+      "mass_imbalance_outlet_pct_max": 4.01704729504341e-14,
+      "mass_imbalance_throat_pct_max": 2.7669465423304108e-14,
+      "divergence_rms": 4.488379007013206e-07,
+      "peak_centreline_throat_change_med_to_fine_pct": 0.2822754469249201,
+      "peak_wss_rate_throat_change_med_to_fine_pct": 0.4112035837360349
+    }
+  ],
+  "cases_medium_200x100": {
+    "0.25": {
+      "peak_centreline_throat": 1.6181454722655164,
+      "peak_wss_rate_throat": 42.972902461978016,
+      "mass_imbalance_outlet_pct_max": 5.899812239328713e-14,
+      "mass_imbalance_throat_pct_max": 4.5525904297735046e-14,
+      "divergence_rms": 1.3395305470878816e-06,
+      "cfd_vs_analytic_rel_l2_mean_over_snapshots": {
+        "u": 0.22388836456776903,
+        "v": 19.943548292833476,
+        "p": 7.351113169095077
+      }
+    },
+    "0.5": {
+      "peak_centreline_throat": 2.224515664013169,
+      "peak_wss_rate_throat": 67.29847099503823,
+      "mass_imbalance_outlet_pct_max": 4.455010981406117e-14,
+      "mass_imbalance_throat_pct_max": 4.448617573485709e-14,
+      "divergence_rms": 1.3635780368707769e-06,
+      "cfd_vs_analytic_rel_l2_mean_over_snapshots": {
+        "u": 0.5002260019175815,
+        "v": 20.317035357911998,
+        "p": 6.073574497301297
+      }
+    },
+    "0.75": {
+      "peak_centreline_throat": 4.644848791179584,
+      "peak_wss_rate_throat": 162.1629248884414,
+      "mass_imbalance_outlet_pct_max": 4.7202440855647914e-14,
+      "mass_imbalance_throat_pct_max": 4.2726892412506635e-14,
+      "divergence_rms": 1.3882304929476484e-06,
+      "cfd_vs_analytic_rel_l2_mean_over_snapshots": {
+        "u": 1.078279475077917,
+        "v": 32.296598999207674,
+        "p": 6.348633690865296
+      }
+    }
+  },
+  "snapshots": "artifacts/cfd_snapshots.npz: 20 phases x s in {0.25,0.5,0.75}, cell-centred u/v/p 200x100, cycle 3"
+}

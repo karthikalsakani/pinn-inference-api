@@ -1,0 +1,55 @@
+{
+  "held_out_points": 2000,
+  "seed": 123,
+  "points": [
+    {
+      "label": "pilot pw=0.003",
+      "physics_weight": 0.003,
+      "L_data": 0.015144856410102811,
+      "L_PDE": 2.78140926361084,
+      "path": "mlruns/1/67a303364a854ae3a0cd79c64ac7488b/artifacts/pilot_K_G_pw003.pt"
+    },
+    {
+      "label": "pilot pw=0.01 (J)",
+      "physics_weight": 0.01,
+      "L_data": 0.020042660346178083,
+      "L_PDE": 1.0874550342559814,
+      "path": "mlruns/1/865b33f4bcea43f195ff3b052f860921/artifacts/pilot_J_G_dropout02.pt"
+    },
+    {
+      "label": "pilot pw=0.01 (I, no strat)",
+      "physics_weight": 0.01,
+      "L_data": 0.01999564633384869,
+      "L_PDE": 1.0360870361328125,
+      "path": "mlruns/1/432bf2f343bc4c0d84242985ea5c39cd/artifacts/pilot_I_D_physical.pt"
+    },
+    {
+      "label": "pilot pw=0.03",
+      "physics_weight": 0.03,
+      "L_data": 0.03286074513279643,
+      "L_PDE": 0.3332146108150482,
+      "path": "mlruns/1/edb80754b684498dbc109fdce9f98db1/artifacts/pilot_L_G_pw03.pt"
+    },
+    {
+      "label": "v3 final pw=0.01 (8000 steps+LBFGS)",
+      "physics_weight": 0.01,
+      "L_data": 0.012766406787835465,
+      "L_PDE": 2.892024278640747,
+      "path": "artifacts/model_v3_2026-12-27.pt"
+    },
+    {
+      "label": "v2 pw=0.01 (scaled resid train)",
+      "physics_weight": 0.01,
+      "L_data": 0.02914796245298212,
+      "L_PDE": 1.076555609703064,
+      "path": "artifacts/model_v2_2026-12-27.pt"
+    }
+  ],
+  "reference": {
+    "label": "analytic reference itself",
+    "physics_weight": null,
+    "L_data": 0.0,
+    "L_PDE": 6.95,
+    "note": "L_PDE measured previously on held-out subset (physical coords); L_data=0 by construction"
+  }
+}

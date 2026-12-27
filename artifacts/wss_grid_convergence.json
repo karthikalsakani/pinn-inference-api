@@ -1,0 +1,301 @@
+{
+  "protocol": "3 cycles, cycle-3 sampling every 0.01, integrated shear = integral gamma_top dx, x in [1.1,2.9], quad08 estimator",
+  "cases": {
+    "0.375": {
+      "grids": [
+        {
+          "nx": 100,
+          "ny": 50,
+          "dt": 0.002,
+          "dy": 0.04,
+          "peak_wss_throat_quad08": 194.31449737735463,
+          "mean_wss_throat_quad08": 94.33971337284862,
+          "peak_integrated_throat_shear": 60.522315431827394,
+          "mean_integrated_throat_shear": 34.623197253754455,
+          "peak_centreline_throat": 1.8291451914811532,
+          "divergence_rms": 6.655633163889063e-06,
+          "estimators_peak": {
+            "quad08": 194.31449737735463,
+            "quad04": NaN,
+            "cubic08": NaN,
+            "cubic12": 203.80356301708812,
+            "fd_nearest": 175.97868571273887
+          },
+          "estimators_mean": {
+            "quad08": 94.33971337284862,
+            "quad04": NaN,
+            "cubic08": NaN,
+            "cubic12": 98.98529055209093,
+            "fd_nearest": 85.36151251914161
+          },
+          "estimator_npts": {
+            "quad08": 2,
+            "quad04": null,
+            "cubic08": null,
+            "cubic12": 3
+          },
+          "fd_nearest_d": 0.004999999999999893,
+          "seconds": 1.4
+        },
+        {
+          "nx": 200,
+          "ny": 100,
+          "dt": 0.001,
+          "dy": 0.02,
+          "peak_wss_throat_quad08": 47.765162421270624,
+          "mean_wss_throat_quad08": 22.959264878948197,
+          "peak_integrated_throat_shear": 31.597423646315896,
+          "mean_integrated_throat_shear": 18.482742443985945,
+          "peak_centreline_throat": 1.8495445724680695,
+          "divergence_rms": 1.3519216607650558e-06,
+          "estimators_peak": {
+            "quad08": 47.765162421270624,
+            "quad04": 59.86538160665842,
+            "cubic08": 59.94313093903776,
+            "cubic12": 53.7931949198889,
+            "fd_nearest": 49.019025955268354
+          },
+          "estimators_mean": {
+            "quad08": 22.959264878948197,
+            "quad04": 29.00746813075758,
+            "cubic08": 29.07564283745819,
+            "cubic12": 26.019117088764528,
+            "fd_nearest": 23.55624748628362
+          },
+          "estimator_npts": {
+            "quad08": 4,
+            "quad04": 2,
+            "cubic08": 4,
+            "cubic12": 6
+          },
+          "fd_nearest_d": 0.014999999999999902,
+          "seconds": 8.4
+        },
+        {
+          "nx": 320,
+          "ny": 160,
+          "dt": 0.000625,
+          "dy": 0.0125,
+          "peak_wss_throat_quad08": 50.377584099009205,
+          "mean_wss_throat_quad08": 24.220757551014458,
+          "peak_integrated_throat_shear": 31.133618117475393,
+          "mean_integrated_throat_shear": 18.038404981404106,
+          "peak_centreline_throat": 1.847086369918514,
+          "divergence_rms": 4.4479883608725644e-07,
+          "estimators_peak": {
+            "quad08": 50.377584099009205,
+            "quad04": 67.47528656326465,
+            "cubic08": 65.34939184301184,
+            "cubic12": 54.45448923596081,
+            "fd_nearest": 74.78881408451078
+          },
+          "estimators_mean": {
+            "quad08": 24.220757551014458,
+            "quad04": 32.74019189819008,
+            "cubic08": 31.71939969726761,
+            "cubic12": 26.32107969949207,
+            "fd_nearest": 36.29313861641594
+          },
+          "estimator_npts": {
+            "quad08": 6,
+            "quad04": 3,
+            "cubic08": 6,
+            "cubic12": 10
+          },
+          "fd_nearest_d": 0.006249999999999867,
+          "seconds": 28.0
+        }
+      ],
+      "convergence": {
+        "peak_wss_throat_quad08": {
+          "coarse": 194.31449737735463,
+          "medium": 47.765162421270624,
+          "fine": 50.377584099009205,
+          "change_coarse_to_medium_pct": 306.81217759415205,
+          "change_medium_to_fine_pct": 5.185682728660187
+        },
+        "mean_wss_throat_quad08": {
+          "coarse": 94.33971337284862,
+          "medium": 22.959264878948197,
+          "fine": 24.220757551014458,
+          "change_coarse_to_medium_pct": 310.900409356532,
+          "change_medium_to_fine_pct": 5.208312206623879
+        },
+        "peak_integrated_throat_shear": {
+          "coarse": 60.522315431827394,
+          "medium": 31.597423646315896,
+          "fine": 31.133618117475393,
+          "change_coarse_to_medium_pct": 91.54193110577862,
+          "change_medium_to_fine_pct": 1.489725759114927,
+          "observed_order": 4.0,
+          "richardson_extrapolated": 31.05010372521803
+        },
+        "mean_integrated_throat_shear": {
+          "coarse": 34.623197253754455,
+          "medium": 18.482742443985945,
+          "fine": 18.038404981404106,
+          "change_coarse_to_medium_pct": 87.32716402170293,
+          "change_medium_to_fine_pct": 2.463285767449553,
+          "observed_order": 4.0,
+          "richardson_extrapolated": 17.958396075004323
+        },
+        "peak_centreline_throat": {
+          "coarse": 1.8291451914811532,
+          "medium": 1.8495445724680695,
+          "fine": 1.847086369918514,
+          "change_coarse_to_medium_pct": 1.1029407612326396,
+          "change_medium_to_fine_pct": 0.13308541439044172
+        }
+      }
+    },
+    "0.625": {
+      "grids": [
+        {
+          "nx": 100,
+          "ny": 50,
+          "dt": 0.002,
+          "dy": 0.04,
+          "peak_wss_throat_quad08": 74.3979792437051,
+          "mean_wss_throat_quad08": 36.784100805885416,
+          "peak_integrated_throat_shear": 43.16757384325807,
+          "mean_integrated_throat_shear": 27.129743153535607,
+          "peak_centreline_throat": 3.069591567283693,
+          "divergence_rms": 6.758492966517887e-06,
+          "estimators_peak": {
+            "quad08": 74.3979792437051,
+            "quad04": NaN,
+            "cubic08": NaN,
+            "cubic12": 81.25399288715394,
+            "fd_nearest": 57.395461727759326
+          },
+          "estimators_mean": {
+            "quad08": 36.784100805885416,
+            "quad04": NaN,
+            "cubic08": NaN,
+            "cubic12": 39.87004797547601,
+            "fd_nearest": 29.082429706746243
+          },
+          "estimator_npts": {
+            "quad08": 2,
+            "quad04": null,
+            "cubic08": null,
+            "cubic12": 3
+          },
+          "fd_nearest_d": 0.03499999999999992,
+          "seconds": 1.5
+        },
+        {
+          "nx": 200,
+          "ny": 100,
+          "dt": 0.001,
+          "dy": 0.02,
+          "peak_wss_throat_quad08": 106.90417340347791,
+          "mean_wss_throat_quad08": 52.13426514848663,
+          "peak_integrated_throat_shear": 39.13996844263743,
+          "mean_integrated_throat_shear": 23.05701798951233,
+          "peak_centreline_throat": 2.9036871302447627,
+          "divergence_rms": 1.3753137635155824e-06,
+          "estimators_peak": {
+            "quad08": 106.90417340347791,
+            "quad04": 262.859381877764,
+            "cubic08": 172.2934711582499,
+            "cubic12": 122.47957287038182,
+            "fd_nearest": 226.5995709125701
+          },
+          "estimators_mean": {
+            "quad08": 52.13426514848663,
+            "quad04": 126.70768320934914,
+            "cubic08": 83.06473812886348,
+            "cubic12": 59.32396420610897,
+            "fd_nearest": 109.34644788043224
+          },
+          "estimator_npts": {
+            "quad08": 4,
+            "quad04": 2,
+            "cubic08": 4,
+            "cubic12": 6
+          },
+          "fd_nearest_d": 0.004999999999999893,
+          "seconds": 6.3
+        },
+        {
+          "nx": 320,
+          "ny": 160,
+          "dt": 0.000625,
+          "dy": 0.0125,
+          "peak_wss_throat_quad08": 102.18946123452466,
+          "mean_wss_throat_quad08": 49.32293134516217,
+          "peak_integrated_throat_shear": 37.45521808281418,
+          "mean_integrated_throat_shear": 22.346829107996147,
+          "peak_centreline_throat": 2.8976760447569045,
+          "divergence_rms": 4.530321674482916e-07,
+          "estimators_peak": {
+            "quad08": 102.18946123452466,
+            "quad04": 136.02286971264655,
+            "cubic08": 132.8919604192923,
+            "cubic12": 111.06888477635175,
+            "fd_nearest": 148.19603554260593
+          },
+          "estimators_mean": {
+            "quad08": 49.32293134516217,
+            "quad04": 64.56012138873787,
+            "cubic08": 62.96745728102873,
+            "cubic12": 53.26927215856827,
+            "fd_nearest": 70.51715300174018
+          },
+          "estimator_npts": {
+            "quad08": 6,
+            "quad04": 3,
+            "cubic08": 6,
+            "cubic12": 10
+          },
+          "fd_nearest_d": 0.006249999999999867,
+          "seconds": 29.7
+        }
+      ],
+      "convergence": {
+        "peak_wss_throat_quad08": {
+          "coarse": 74.3979792437051,
+          "medium": 106.90417340347791,
+          "fine": 102.18946123452466,
+          "change_coarse_to_medium_pct": 30.406852347183758,
+          "change_medium_to_fine_pct": 4.613697060338735
+        },
+        "mean_wss_throat_quad08": {
+          "coarse": 36.784100805885416,
+          "medium": 52.13426514848663,
+          "fine": 49.32293134516217,
+          "change_coarse_to_medium_pct": 29.443522986046734,
+          "change_medium_to_fine_pct": 5.69985142134138
+        },
+        "peak_integrated_throat_shear": {
+          "coarse": 43.16757384325807,
+          "medium": 39.13996844263743,
+          "fine": 37.45521808281418,
+          "change_coarse_to_medium_pct": 10.290262258446619,
+          "change_medium_to_fine_pct": 4.498039114598774,
+          "observed_order": 0.8181770442610654,
+          "richardson_extrapolated": 33.86259792256617
+        },
+        "mean_integrated_throat_shear": {
+          "coarse": 27.129743153535607,
+          "medium": 23.05701798951233,
+          "fine": 22.346829107996147,
+          "change_coarse_to_medium_pct": 17.66371161212515,
+          "change_medium_to_fine_pct": 3.17802976916338,
+          "observed_order": 2.243960990247562,
+          "richardson_extrapolated": 21.967257419637498
+        },
+        "peak_centreline_throat": {
+          "coarse": 3.069591567283693,
+          "medium": 2.9036871302447627,
+          "fine": 2.8976760447569045,
+          "change_coarse_to_medium_pct": 5.7135782747001915,
+          "change_medium_to_fine_pct": 0.20744504889477403,
+          "observed_order": 4.0,
+          "richardson_extrapolated": 2.896593668372603
+        }
+      }
+    }
+  }
+}

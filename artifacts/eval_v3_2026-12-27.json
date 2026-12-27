@@ -1,0 +1,32 @@
+{
+  "trained_model": true,
+  "held_out_points": 2000,
+  "seed": 123,
+  "relative_l2_u": 0.1560983921758433,
+  "relative_l2_v": 0.08732203579854837,
+  "relative_l2_p": 0.04851488349274278,
+  "physics_residual_mse": 16.73497200012207,
+  "physics_residual_mse_physical": 2.7107248306274414,
+  "latency_ms_p50": 201.54006250004386,
+  "latency_ms_p95": 460.6492735499612,
+  "stenosis_strata": {
+    "stenosis_0.0-0.3": {
+      "points": 856,
+      "relative_l2_u": 0.15546824033226278,
+      "relative_l2_v": 0.15626519671242767,
+      "relative_l2_p": 0.06300074225417518
+    },
+    "stenosis_0.3-0.5": {
+      "points": 597,
+      "relative_l2_u": 0.14952491091178077,
+      "relative_l2_v": 0.07251497573310707,
+      "relative_l2_p": 0.04670145063225083
+    },
+    "stenosis_0.5-0.7": {
+      "points": 547,
+      "relative_l2_u": 0.1622091895765243,
+      "relative_l2_v": 0.08696191668646625,
+      "relative_l2_p": 0.042765905778858665
+    }
+  }
+}
